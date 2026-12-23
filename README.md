@@ -2,7 +2,7 @@
 
 Code for "CLASP: CLIP-Aligned Semantic Poisoning for Class-Dispersive Misclassification", by Agamya Jain, Nikhil Gupta, Anukriti Kaushal, Rajeev Kumar and Altaf Hussain.
 
-- Paper, WiCV workshop at ECCV 2026: https://openreview.net/pdf?id=51OzilqKjs
+- Paper, WiCV workshop at ECCV 2026: [CLASP_paper_ECCV2026.pdf](CLASP_paper_ECCV2026.pdf), also on [OpenReview](https://openreview.net/pdf?id=51OzilqKjs)
 - Poster for WiCV: [CLASP_poster_ECCV2026.pdf](CLASP_poster_ECCV2026.pdf)
 - Abstract, WiML workshop at NeurIPS 2026 (poster): https://openreview.net/pdf?id=0hZSs5giHd
 
